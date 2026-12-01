@@ -18,11 +18,7 @@ It combines web development and data analytics to turn student assessment data i
 
 ---
 
-## 🚀 Features
 
-\<table>
-\<tr>
-\<td width="50%">
 
 ### 🎯 Career Exploration
 
