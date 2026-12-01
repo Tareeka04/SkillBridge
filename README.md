@@ -2,9 +2,6 @@
 
 ### Bridge the Gap Between Your Skills and Your Dream Career.
 
-\<p align="center">   A Career Readiness & Skill Assessment Platform \</p>
-
-\<p align="center">   ![PHP]\([https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white))   ![MySQL]\([https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white))   ![Bootstrap]\([https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white))   ![JavaScript]\([https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black))   ![Python]\([https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)) \</p>
 
 ---
 
@@ -31,7 +28,7 @@ Explore career paths including:
 - Full Stack Developer
 - Cybersecurity Analyst
 
-\</td> \<td width="50%">
+
 
 ### 📊 Career Readiness Dashboard
 
@@ -40,10 +37,7 @@ Explore career paths including:
 - Performance overview
 - Progress tracking
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%">
+
 
 ### 🧠 Student Analyzer
 
@@ -51,8 +45,6 @@ Explore career paths including:
 - Result-based feedback
 - Pass and retry evaluation
 
-\</td>
-\<td width="50%">
 
 ### 🔐 Student Account Management
 
@@ -61,18 +53,13 @@ Explore career paths including:
 - Individual student data
 - Personalized dashboard
 
-\</td>
-\</tr>
-\<tr>
-\<td colspan="2">
+
 
 ### 📈 Data Analytics
 
 Python-based analytics processes student performance data and demonstrates how analytical and machine learning techniques can support student assessment.
 
-\</td>
-\</tr>
-\</table>
+
 
 ---
 
@@ -225,10 +212,8 @@ I built SkillBridge to explore the integration of web technologies, databases an
 
 ---
 
-\<p align="center">
-&#x20; 💜 \<strong>Discover. Assess. Improve. Succeed.\</strong>
-\</p>
 
-\<p align="center">
-&#x20; ⭐ If you find SkillBridge interesting, consider starring this repository!
-\</p>
+ 💜 \<strong>Discover. Assess. Improve. Succeed.
+
+ ⭐ If you find SkillBridge interesting, consider starring this repository!
+
