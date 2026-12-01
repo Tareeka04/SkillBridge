@@ -1,0 +1,1 @@
+</main><footer class="sb-footer"><div class="container d-flex justify-content-between gap-3 flex-wrap"><span>© <?=date('Y')?> SkillBridge</span><span>Learn • Practice • Validate • Launch</span></div></footer><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="js/app.js"></script></body></html>

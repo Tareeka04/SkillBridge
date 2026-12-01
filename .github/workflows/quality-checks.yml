@@ -1,0 +1,26 @@
+name: Project quality checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  syntax-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+      - name: Check PHP syntax
+        run: find . -name '*.php' -print0 | xargs -0 -n1 php -l
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check Python syntax and notebook JSON
+        run: |
+          python -m py_compile analytics/ml_engine.py
+          python -c "import json; json.load(open('analytics/SkillBridge_DataScience.ipynb', encoding='utf-8'))"

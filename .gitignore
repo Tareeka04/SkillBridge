@@ -1,0 +1,28 @@
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Python environments and bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Generated analytics output (may contain learner performance data)
+analytics/results/*.json
+analytics/results/*.csv
+!analytics/results/README.md
+!analytics/results/.gitkeep
+!analytics/results/.htaccess
+
+# Logs, temporary files and editor metadata
+*.log
+*.tmp
+*.bak
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
