@@ -1,358 +1,238 @@
-\# 💜 SkillBridge
+# 💜 SkillBridge
 
+### Bridge the Gap Between Your Skills and Your Dream Career.
 
+\<p align="center">   A Career Readiness & Skill Assessment Platform \</p>
 
-\### Your Career Readiness \& Skill Development Platform
+\<p align="center">   ![PHP]\([https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white))   ![MySQL]\([https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white))   ![Bootstrap]\([https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white))   ![JavaScript]\([https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black))   ![Python]\([https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)) \</p>
 
+---
 
+## ✨ What is SkillBridge?
 
-\\<p align="center">   \\<strong>Discover your skills. Identify your gaps. Build your career.\\</strong> \\</p>
+Choosing a career is easy. Knowing whether you have the right skills for it is the real challenge.
 
+**SkillBridge** is a student-focused platform that helps users assess their skills, explore career opportunities, identify skill gaps and track their career readiness.
 
+It combines web development and data analytics to turn student assessment data into meaningful performance insights.
 
-\\<p align="center">   \\<img src="\[https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\\\&logo=php\\\&logoColor=white)" />   \\<img src="\[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\\\&logo=mysql\\\&logoColor=white)" />   \\<img src="\[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\\\&logo=bootstrap\\\&logoColor=white)" />   \\<img src="\[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\\\&logo=javascript\\\&logoColor=black)" />   \\<img src="\[https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\\\&logo=python\\\&logoColor=white)" /> \\</p>
+---
 
+## 🚀 Features
 
+\<table>
+\<tr>
+\<td width="50%">
 
-\---
+### 🎯 Career Exploration
 
+Explore career paths including:
 
+- Data Analyst
+- Data Scientist
+- AI/ML Engineer
+- Cloud Engineer
+- Full Stack Developer
+- Cybersecurity Analyst
 
-\## 🌟 About SkillBridge
+\</td> \<td width="50%">
 
+### 📊 Career Readiness Dashboard
 
+- Career readiness score
+- Skill-wise progress
+- Performance overview
+- Progress tracking
 
-\*\*SkillBridge\*\* is a career readiness and skill assessment platform designed to help students understand their current abilities, identify skill gaps and prepare for their desired career paths.
+\</td>
+\</tr>
+\<tr>
+\<td width="50%">
 
+### 🧠 Student Analyzer
 
+- Assessment performance analysis
+- Result-based feedback
+- Pass and retry evaluation
 
-The platform provides career-oriented assessments, skill analysis, personalized progress tracking and data-driven insights to help students make informed decisions about their professional development.
+\</td>
+\<td width="50%">
 
+### 🔐 Student Account Management
 
+- User registration
+- Secure login
+- Individual student data
+- Personalized dashboard
 
-Instead of simply displaying learning resources, SkillBridge focuses on understanding where a student currently stands and what skills need improvement.
+\</td>
+\</tr>
+\<tr>
+\<td colspan="2">
 
+### 📈 Data Analytics
 
+Python-based analytics processes student performance data and demonstrates how analytical and machine learning techniques can support student assessment.
 
-\## 🎯 Key Features
+\</td>
+\</tr>
+\</table>
 
+---
 
+## 🛠️ Technology Stack
 
-| Feature                       | Description                                                                                        |
+| Layer                   | Technologies                         |
+| :---------------------- | :----------------------------------- |
+| Frontend                | HTML5, CSS3, JavaScript, Bootstrap 5 |
+| Backend                 | PHP                                  |
+| Database                | MySQL                                |
+| Data Analytics          | Python, Pandas, NumPy                |
+| Machine Learning        | Scikit-learn                         |
+| Visualization           | Matplotlib                           |
+| Development Environment | XAMPP, phpMyAdmin, Jupyter Notebook  |
+| Version Control         | Git, GitHub                          |
 
-| ----------------------------- | -------------------------------------------------------------------------------------------------- |
+---
 
-| 👤 Student Authentication     | User registration, login and account management                                                    |
+## 🧪 Data Science Behind the Project
 
-| 🎯 Career Selection           | Explore career paths such as Data Analyst, Data Scientist, AI/ML Engineer, Cloud Engineer and more |
+SkillBridge includes a Python analytics module for processing and analysing student performance.
 
-| 📊 Skill Assessment           | Evaluate existing knowledge and identify skill gaps                                                |
-
-| 📈 Career Readiness Dashboard | View readiness scores and skill-wise progress                                                      |
-
-| 🧠 Student Analyzer           | Analyze assessment performance and provide result-based feedback                                   |
-
-| 📉 Data Analytics             | Use analytical techniques to understand student performance                                        |
-
-| 🔐 User-specific Data         | Maintain student information and assessment results                                                |
-
-
-
-\## 💻 Technology Stack
-
-
-
-\### Frontend
-
-
-
-\- HTML5
-
-\- CSS3
-
-\- JavaScript
-
-\- Bootstrap 5
-
-
-
-\### Backend
-
-
-
-\- PHP
-
-\- MySQL
-
-
-
-\### Data Science \& Analytics
-
-
-
-\- Python
-
-\- Pandas
-
-\- NumPy
-
-\- Scikit-learn
-
-\- Matplotlib
-
-
-
-\### Development Tools
-
-
-
-\- Visual Studio Code
-
-\- XAMPP
-
-\- phpMyAdmin
-
-\- Jupyter Notebook
-
-\- Git \& GitHub
-
-
-
-\## 📊 Data Science Implementation
-
-
-
-Data Science is an important part of SkillBridge. The analytics component helps process and interpret student assessment data.
-
-
-
-| Technology   | Purpose                                    |
-
-| ------------ | ------------------------------------------ |
-
+| Technology   | Application                                |
+| :----------- | :----------------------------------------- |
 | Pandas       | Data handling and preprocessing            |
-
-| NumPy        | Numerical operations                       |
-
+| NumPy        | Numerical computations                     |
 | Scikit-learn | Machine learning and analytical processing |
-
 | Matplotlib   | Data visualization                         |
 
-
-
-The analytics module demonstrates how student performance data can be used to generate meaningful insights.
-
-
-
-\*Note: Demonstration results based on synthetic training data should not be interpreted as independently validated real-world model performance.\*
-
-
-
-\## 🏗️ Project Architecture
-
-
+**Analytics Workflow**
 
 ```text
-
-SkillBridge/
-
-│
-
-├── assets/
-
-├── css/
-
-├── js/
-
-├── analytics/
-
-│   ├── ml\_engine.py
-
-│   ├── results/
-
-│   └── SkillBridge\_DataScience.ipynb
-
-│
-
-├── database.sql
-
-├── db.php
-
-├── auth.php
-
-├── register.php
-
-├── login.php
-
-├── dashboard.php
-
-├── analytics.php
-
-├── README.md
-
-└── .gitignore
-
+Student Assessment Data
+          ↓
+   Data Collection
+          ↓
+  Data Preprocessing
+          ↓
+ Analytical Processing
+          ↓
+ Performance Analysis
+          ↓
+ Insights & Results
 ```
 
+> **Note:** The analytics module uses synthetic demonstration data. Its results are intended for academic demonstration and are not evidence of independently validated real-world model performance.
 
+---
 
-\*The structure above highlights the main application and analytics components; additional PHP files and folders support the complete application.\*
+## 🏗️ How It Works
 
+```mermaid
+flowchart TD
+    A([Student]) --> B[Register / Login]
+    B --> C[Select Career Path]
+    C --> D[Skill Assessment]
+    D --> E[Performance Analysis]
+    E --> F[Career Readiness Dashboard]
+    E --> G[Student Analyzer]
+    F --> H[Track Skill Progress]
+    G --> H
+```
 
+---
 
-\## ⚙️ Installation \& Setup
+## 💻 Getting Started
 
+Follow these instructions to run SkillBridge on your local machine.
 
+### Prerequisites
 
-Follow these steps to run SkillBridge locally.
+- Windows 10/11
+- XAMPP
+- PHP 8.2 or compatible version
+- MySQL
+- Python 3.10+ for the analytics module
 
-
-
-\### 1. Clone the repository
-
-
+### 1. Clone the repository
 
 ```bash
-
 git clone https://github.com/Tareeka04/SkillBridge.git
-
 ```
 
+### 2. Move the folder
 
-
-\### 2. Move the project into XAMPP
-
-
-
-Copy the project folder into:
-
-
+Place the project inside the XAMPP `htdocs` directory:
 
 ```text
-
-C:\\xampp\\htdocs\\
-
+C:\xampp\htdocs\SkillBridge
 ```
 
+### 3. Start XAMPP
 
+Start:
 
-\### 3. Start XAMPP
+- Apache
+- MySQL
 
+### 4. Set up the database
 
+1. Open `http://localhost/phpmyadmin/`
+2. Select the SQL tab.
+3. Import or execute the project's `database.sql` file.
 
-Start the following services:
+⚠️ **Warning:** The supplied SQL script drops and recreates the `skillbridge_db` database. Back up any existing database with that name before importing.
 
+### 5. Launch the application
 
-
-\- Apache
-
-\- MySQL
-
-
-
-\### 4. Configure the database
-
-
-
-1\. Open `http://localhost/phpmyadmin/`.
-
-2\. Open the SQL tab.
-
-3\. Import the provided `database.sql` file.
-
-
-
-⚠️ \*\*Important:\*\* The supplied SQL script drops and recreates the `skillbridge\_db` database. Back up any existing database with that name before importing.
-
-
-
-\### 5. Open the application
-
-
-
-Visit:
-
-
+Open your browser and visit:
 
 ```text
-
 http://localhost/SkillBridge/
-
 ```
 
+Register an account and explore the platform.
 
+---
 
-Register a new account and start exploring SkillBridge.
+## 📁 Project Modules
 
+| Module            | Purpose                                   |
+| :---------------- | :---------------------------------------- |
+| Authentication    | Registration and login                    |
+| Dashboard         | Career readiness and skill progress       |
+| Career Assessment | Evaluate student skills                   |
+| Student Analyzer  | Analyse assessment results                |
+| Analytics         | Python-based performance analysis         |
+| Database          | Store application and student information |
 
+---
 
-\## 🔍 Project Highlights
+## 🔮 Future Scope
 
+- More career-specific assessments
+- Expanded student performance analytics
+- Personalized learning recommendations
+- Advanced data visualizations
+- More detailed career readiness reports
 
+---
 
-\- Combines web development with data analytics.
+## 👩‍💻 About the Developer
 
-\- Focuses on career-oriented skill assessment.
+**Tareeka Rane**
+MCA Student | Aspiring Data Analyst | Developer
 
-\- Provides student performance insights.
+I built SkillBridge to explore the integration of web technologies, databases and data analytics in solving a practical student career-readiness problem.
 
-\- Demonstrates integration of PHP, MySQL and Python.
+🔗 **GitHub:** [Tareeka04](https://github.com/Tareeka04)
 
-\- Designed with a responsive Bootstrap-based interface.
+---
 
+\<p align="center">
+&#x20; 💜 \<strong>Discover. Assess. Improve. Succeed.\</strong>
+\</p>
 
-
-\## 🎓 Project Information
-
-
-
-\*\*Project Name:\*\* SkillBridge
-
-\*\*Project Type:\*\* MCA Academic Project
-
-\*\*Domain:\*\* Web Development \& Data Science
-
-\*\*Developer:\*\* Tareeka Rane
-
-
-
-\## 🚀 Future Enhancements
-
-
-
-\- More career-specific assessments.
-
-\- Advanced student performance analytics.
-
-\- Personalized learning recommendations.
-
-\- Expanded career readiness reports.
-
-\- Additional interactive visualizations.
-
-
-
-\## 👩‍💻 Developed With Passion
-
-
-
-SkillBridge aims to bridge the gap between students' current skills and their career aspirations.
-
-
-
-\\<p align="center">   \\<strong>💜 Learn • Analyze • Improve • Succeed\\</strong> \\</p>
-
-
-
-\\<p align="center">   ⭐ If you find this project interesting, consider giving this repository a star! \\</p>
-
-
-
-\\<p align="center">
-
-\&#x20; \\<a href="\[https://github.com/Tareeka04](https://github.com/Tareeka04)">GitHub Profile\\</a>
-
-\\</p>
-
-
-
+\<p align="center">
+&#x20; ⭐ If you find SkillBridge interesting, consider starring this repository!
+\</p>
