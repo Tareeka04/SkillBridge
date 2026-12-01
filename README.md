@@ -213,7 +213,7 @@ I built SkillBridge to explore the integration of web technologies, databases an
 ---
 
 
- 💜 \<strong>Discover. Assess. Improve. Succeed.
+ 💜 Discover. Assess. Improve. Succeed.
 
  ⭐ If you find SkillBridge interesting, consider starring this repository!
 
